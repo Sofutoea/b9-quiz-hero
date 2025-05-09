@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+          rel="stylesheet"
+        />
+        <link
+          rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
+          crossorigin="anonymous"
+          referrerpolicy="no-referrer"
+        />
+        <title>Quiz Hero | sm-blog</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+         
+        <script>
+          tailwind.config = {
+            theme: {
+              extend: {
+                fontFamily: {
+                  common: ["Rubik", "sans-serif"],
+                },
+              },
+            },
+          };
+        </script>
+      </head>
+<body class="bg-white font-common">
+    <!-- header -->
+    <header class="h-16 flex items-center shadow-sm">
+        <nav class="flex justify-between items-center w-9/12 mx-auto">
+          <div class="text-zinc-800 font-bold uppercase">
+            <h1 class="text-lg">Quiz <span class="text-green-700">HERO</span></h1>
+            <p class="text-[10px] font-normal capitalize -mt-1">
+              Get ready to Quiz and be amazed!
+            </p>
+          </div>
+          <a
+            href="/index.html"
+            class="bg-green-600 font-light text-sm px-5 py-1 rounded text-white"
+          >
+            sm-exam
+          </a>
+        </nav>
+      </header>
+      <main>
+        <!-- generate some question about javascript
+         also generate answers in3-4 line 
+         and give me a section in html with this structure
+         with this structure
+            -->
+            <section class="lg:w-9/12 md:w-[90%] w-[95%] mx-auto space-y-5 px-10">
+                <article class="space-y-3">
+                    <h2 class="text-xl font-bold">
+                        <span class="text-red-600">Q1:</span> What is JavaScript?
+                    </h2>
+                    <p>
+                        <span class="text-green-600">Answer:</span> JavaScript is a programming language commonly used to create interactive effects within web browsers. It allows developers to implement dynamic features like content updates, animations, and form validation.
+                    </p>
+                </article>
+            
+                <article class="space-y-3">
+                    <h2 class="text-xl font-bold">
+                        <span class="text-red-600">Q2:</span> What is the difference between let, const, and var?
+                    </h2>
+                    <p>
+                        <span class="text-green-600">Answer:</span> <code>var</code> is function-scoped, while <code>let</code> and <code>const</code> are block-scoped. <code>const</code> is used for variables whose value should not change, while <code>let</code> is used for variables that can be reassigned.
+                    </p>
+                </article>
+            
+                <article class="space-y-3">
+                    <h2 class="text-xl font-bold">
+                        <span class="text-red-600">Q3:</span> What are JavaScript promises?
+                    </h2>
+                    <p>
+                        <span class="text-green-600">Answer:</span> Promises in JavaScript are used to handle asynchronous operations. They represent a value that may be available now, or in the future, or never. Promises have three states: pending, resolved, and rejected.
+                    </p>
+                </article>
+            
+                <article class="space-y-3">
+                    <h2 class="text-xl font-bold">
+                        <span class="text-red-600">Q4:</span> What is the DOM in JavaScript?
+                    </h2>
+                    <p>
+                        <span class="text-green-600">Answer:</span> The DOM (Document Object Model) is a programming interface for HTML and XML documents. It represents the structure of a document as a tree of objects, allowing JavaScript to interact with and manipulate the content, structure, and styles of web pages.
+                    </p>
+                </article>
+            
+                <article class="space-y-3">
+                    <h2 class="text-xl font-bold">
+                        <span class="text-red-600">Q5:</span> What is an arrow function in JavaScript?
+                    </h2>
+                    <p>
+                        <span class="text-green-600">Answer:</span> An arrow function is a shorthand syntax for writing functions in JavaScript. It uses the <code>=></code> syntax and does not bind its own <code>this</code>, making it useful in situations where the lexical <code>this</code> is required.
+                    </p>
+                </article>
+            </section>
+            
+      </main>
+    
+</body>
+</html>

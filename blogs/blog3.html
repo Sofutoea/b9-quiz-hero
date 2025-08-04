@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Quiz Hero || Blog</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        common: ["Rubik", "sans-serif"],
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+
+<body class="bg-white font-common">
+    <header class="h-16 flex items-center shadow-sm">
+        <nav class="flex justify-between items-center w-9/12 mx-auto">
+            <div class="text-zinc-800 font-bold uppercase">
+                <h1 class="text-lg">Quiz <span class="text-green-700">Blog</span></h1>
+                <p class="text-[10px] font-normal capitalize -mt-1">
+                    Get ready to Quiz and be amazed!
+                </p>
+            </div>
+            <a href="/index.html" class="bg-green-600 font-light text-sm px-5 py-1 rounded text-white">
+                Exam
+            </a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Basic JavaScript Questions -->
+        <section class="lg:w-9/12 md:w-[90%] w-[95%] mx-auto space-y-5 py-10">
+            <h2 class="text-2xl font-bold text-center text-zinc-800 mb-6">Basic JavaScript Questions</h2>
+
+            <article class="space-y-3 border-b-2 pb-5">
+                <h3 class="text-xl font-bold"><span class="text-red-600">Q1: </span>What is JavaScript?</h3>
+                <p><span class="text-green-600">Answer: </span>JavaScript is a lightweight, interpreted programming
+                    language used to make web pages interactive. It runs in the browser and is widely used for frontend
+                    development.</p>
+            </article>
+
+            <article class="space-y-3 border-b-2 pb-5">
+                <h3 class="text-xl font-bold"><span class="text-red-600">Q2: </span>What is the difference between let,
+                    const, and var?</h3>
+                <p><span class="text-green-600">Answer: </span>var is function-scoped, while let and const are
+                    block-scoped. const variables cannot be reassigned, but let can. Avoid using var in modern
+                    JavaScript.</p>
+            </article>
+
+            <article class="space-y-3 border-b-2 pb-5">
+                <h3 class="text-xl font-bold"><span class="text-red-600">Q3: </span>What is a closure in JavaScript?
+                </h3>
+                <p><span class="text-green-600">Answer: </span>A closure is a function that has access to its own scope,
+                    the outer function's scope, and the global scope. It allows data to persist between function calls.
+                </p>
+            </article>
+
+            <article class="space-y-3 border-b-2 pb-5">
+                <h3 class="text-xl font-bold"><span class="text-red-600">Q4: </span>What are arrow functions?</h3>
+                <p><span class="text-green-600">Answer: </span>Arrow functions are a shorter syntax for writing
+                    functions in ES6. They don't have their own this, making them useful in certain callbacks or
+                    functional code.</p>
+            </article>
+
+            <article class="space-y-3 border-b-2 pb-5">
+                <h3 class="text-xl font-bold"><span class="text-red-600">Q5: </span>What is the DOM in JavaScript?</h3>
+                <p><span class="text-green-600">Answer: </span>The DOM (Document Object Model) is a programming
+                    interface that represents HTML or XML documents. JavaScript can use it to read or change content,
+                    structure, and style.</p>
+            </article>
+        </section>
+
+        <!-- Advanced JavaScript Questions -->
+        <section class="lg:w-9/12 md:w-[90%] w-[95%] mx-auto space-y-5 py-10 border-t-2 mt-10">
+            <h2 class="text-2xl font-bold text-center text-zinc-800 mb-6">Advanced JavaScript Questions</h2>
+
+            <article class="space-y-3 border-b-2 pb-5">
+                <h3 class="text-xl font-bold"><span class="text-red-600">Q6: </span>What is the event loop in
+                    JavaScript?</h3>
+                <p><span class="text-green-600">Answer: </span>The event loop allows JavaScript to perform non-blocking
+                    operations by offloading tasks to the browser, then executing callbacks from the queue when the call
+                    stack is clear.</p>
+            </article>
+
+            <article class="space-y-3 border-b-2 pb-5">
+                <h3 class="text-xl font-bold"><span class="text-red-600">Q7: </span>What is the difference between
+                    microtasks and macrotasks?</h3>
+                <p><span class="text-green-600">Answer: </span>Microtasks (like Promise callbacks) are prioritized and
+                    executed before any macrotasks (like setTimeout). This ensures immediate follow-up actions are
+                    handled quickly.</p>
+            </article>
+
+            <article class="space-y-3 border-b-2 pb-5">
+                <h3 class="text-xl font-bold"><span class="text-red-600">Q8: </span>How does JavaScript's garbage
+                    collection work?</h3>
+                <p><span class="text-green-600">Answer: </span>JavaScript uses reachability-based garbage collection. If
+                    an object is no longer reachable from the root (like global scope), it is removed from memory
+                    automatically.</p>
+            </article>
+
+            <article class="space-y-3 border-b-2 pb-5">
+                <h3 class="text-xl font-bold"><span class="text-red-600">Q9: </span>How do JavaScript Proxies work?</h3>
+                <p><span class="text-green-600">Answer: </span>Proxies let you define custom behavior for fundamental
+                    operations (like get, set). They wrap objects and can be used for logging, validation, or reactive
+                    frameworks.</p>
+            </article>
+
+            <article class="space-y-3 border-b-2 pb-5">
+                <h3 class="text-xl font-bold"><span class="text-red-600">Q10: </span>What are WeakMaps and when are they
+                    useful?</h3>
+                <p><span class="text-green-600">Answer: </span>WeakMaps hold weak object keys that don’t prevent garbage
+                    collection. They are ideal for storing private data tied to objects without causing memory leaks.
+                </p>
+            </article>
+
+            <article class="space-y-3 border-b-2 pb-5">
+                <h3 class="text-xl font-bold"><span class="text-red-600">Q11: </span>What is tail call optimization
+                    (TCO) in JavaScript?</h3>
+                <p><span class="text-green-600">Answer: </span>TCO is a feature where recursive function calls don’t add
+                    new stack frames. Although part of ES6 spec, it's not widely supported in JavaScript engines like
+                    V8.</p>
+            </article>
+
+            <article class="space-y-3 border-b-2 pb-5">
+                <h3 class="text-xl font-bold"><span class="text-red-600">Q12: </span>What’s the difference between
+                    freeze, seal, and preventExtensions?</h3>
+                <p><span class="text-green-600">Answer: </span>Object.freeze() makes an object immutable, seal()
+                    prevents new properties but allows changes, and preventExtensions() only stops adding new
+                    properties.</p>
+            </article>
+
+            <article class="space-y-3 border-b-2 pb-5">
+                <h3 class="text-xl font-bold"><span class="text-red-600">Q13: </span>How can you manually implement
+                    debounce and throttle?</h3>
+                <p><span class="text-green-600">Answer: </span>Debounce delays execution until a pause occurs, while
+                    throttle limits how often a function runs. Both are used to optimize input or scroll event handlers.
+                </p>
+            </article>
+
+            <article class="space-y-3 border-b-2 pb-5">
+                <h3 class="text-xl font-bold"><span class="text-red-600">Q14: </span>What are JavaScript generators and
+                    their use cases?</h3>
+                <p><span class="text-green-600">Answer: </span>Generators use <code>function*</code> and
+                    <code>yield</code> to pause/resume execution. They’re useful for async workflows, lazy iteration,
+                    and state machines.</p>
+            </article>
+
+            <article class="space-y-3 border-b-2 pb-5">
+                <h3 class="text-xl font-bold"><span class="text-red-600">Q15: </span>What is the module pattern in
+                    JavaScript?</h3>
+                <p><span class="text-green-600">Answer: </span>The module pattern uses closures and IIFEs to encapsulate
+                    private variables and expose public APIs. It's a foundational pattern before ES6 modules existed.
+                </p>
+            </article>
+        </section>
+
+    </main>
+</body>
+
+</html>
